@@ -3,7 +3,11 @@ Vitor Sousa
 </h1>
 
 <p align='center'>
-UX Design | Web Development | Arduino
+UX Design | Web Development | Arduino | Marketing
+</p>
+
+<p align='center'>
+Hi, I'm Vitor: a Computer Science student at CESAR School in Recife, Brazil. I design and code: I combine visual thinking and code to solve real-world problems. I've worked on projects like Recimap, a tactile map with audio description built with Arduino, and Tatu, a password manager built in Python, covering UX research, design in Figma and development.
 </p>
 
 
