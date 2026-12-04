@@ -2,6 +2,12 @@
 Vitor Sousa
 </h1>
 
+<div align='center'>
+How to reach me:
+
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn-white&logoColor=white)](https://www.linkedin.com/in/vitorguisousa/)
+</div>
+
 <p align='center'>
 UX Design | Web Development | Arduino | Marketing
 </p>
